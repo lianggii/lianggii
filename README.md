@@ -16,13 +16,14 @@
 
 I'm **lianggii**. I'm learning Android ROM development by building and testing on my own devices.
 
-- **MistOS 5.2 and LightningOS 1.1 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds and device-tree work.
+- **LightningOS 1.1 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - official maintainer.
+- **MistOS 5.2 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds and device-tree work.
 - **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - a second device I use and test on.
 - Recent work: Floppy kernel integration, XiaomiParts controls, camera behavior, and Lunaris Dolby.
 
 ## Other things I'm making
 
-- **Flow** - a personal, offline-first productivity app for routines, tasks, time tracking, calendars, and daily reflection. It keeps data on-device, without accounts or cloud sync. The app is currently in early development for Fedora Linux; its planned name is **Softly Forward**. [Project repository](https://github.com/lianggii/flow)
+- **Softly Forward** - a personal, offline-first productivity app for routines, tasks, time tracking, calendars, and daily reflection. It keeps data on-device, without accounts or cloud sync. The app is currently in development for Fedora Linux. [Project repository](https://github.com/lianggii/softly-forward)
 
 ## Ginkgo source work
 
