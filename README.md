@@ -19,7 +19,7 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 - **LightningOS 1.1 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - official maintainer.
 - **MistOS 5.2 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds and device-tree work.
 - **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - a second device I use and test on.
-- Recent work: Floppy kernel integration, XiaomiParts controls, camera behavior, and Lunaris Dolby.
+- Recent work: building PenguinOS and BlissRoms OS.
 
 ## Other things I'm making
 
