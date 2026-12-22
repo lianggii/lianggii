@@ -16,10 +16,11 @@
 
 I'm **lianggii**. I'm learning Android ROM development by building and testing on my own devices.
 
-- **LightningOS 1.1 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - official maintainer.
+- **BlissROMs 20.2 (Xylobium) · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds with RUAS kernel, Leica Camera 5.0, and Lunaris Dolby.
+- **LightningOS 1.1 (Ignition) · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds.
 - **MistOS 5.2 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds and device-tree work.
 - **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - a second device I use and test on.
-- Recent work: building PenguinOS and BlissRoms OS.
+- Recent work: building PenguinOS 17.1 for `ginkgo`.
 
 ## Other things I'm making
 
@@ -29,7 +30,9 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 
 | Repository | What lives there |
 | --- | --- |
-| [android_device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/lineage-24.0) | ginkgo/willow device configuration, XiaomiParts integration, and build manifest |
+| [blissroms-ginkgo](https://github.com/lianggii/blissroms-ginkgo) | BlissROMs 20.2 device configuration snapshot, local manifest, platform/kernel patches, and verified build records |
+| [ruas-kernel-ginkgo](https://github.com/lianggii/ruas-kernel-ginkgo) | RUAS kernel for ginkgo (LineageOS sm6125 4.14.357) with KernelSU Next / BakaSU / SUSFS and CPP/CCI camera patches |
+| [android_device_xiaomi_ginkgo](https://github.com/lianggii/android_device_xiaomi_ginkgo/tree/lineage-24.0) | ginkgo/willow device configuration, XiaomiParts integration, and build manifest (`lineage-24.0`; `mistos-17.0` branch for MistOS) |
 | [android_device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi_sm6125-common/tree/lineage-24.0) | shared SM6125 configuration, Dolby audio, and Floppy kernel selection |
 | [Floppy kernel](https://github.com/FlopKernel-Series/flop_trinket-mi_kernel/tree/floppy-unity) | upstream kernel source used by the LightningOS builds |
 
@@ -37,7 +40,7 @@ The ginkgo build is **unofficial**. I only describe a feature as working after I
 
 ## ROM downloads
 
-Browse current ROM releases and device folders on [SourceForge](https://sourceforge.net/projects/lianggii-android-roms/files/).
+Browse current ROM releases and device folders on [SourceForge](https://sourceforge.net/projects/lianggii-android-roms/files/) - LightningOS, MistOS, and BlissROMs for `ginkgo`/`willow`.
 
 ## Support & donations
 
@@ -45,7 +48,7 @@ If my work has been useful, you can [leave a tip or support future builds](https
 
 ## Built on other people's work
 
-MistOS · LineageOS · TheMuppets · Lunaris Dolby, integrated from [skenakun’s fork](https://github.com/skenakun/android_hardware_dolby) → [Sanjis-Android-Playground](https://github.com/Sanjis-Android-Playground/android_hardware_dolby) → [Meow-prjkt upstream](https://github.com/Meow-prjkt/android_hardware_dolby)
+BlissROMs · LightningOS · MistOS · PenguinOS · LineageOS · TheMuppets · Floppy kernel by [Flopster101](https://github.com/Flopster101/flop_ginkgo_kernel) and FlopKernel-Series · base device trees by Skyblueborb · Leica Camera port by HirokiXd and itzdfplayer · Lunaris Dolby, integrated from [skenakun’s fork](https://github.com/skenakun/android_hardware_dolby) → [Sanjis-Android-Playground](https://github.com/Sanjis-Android-Playground/android_hardware_dolby) → [Meow-prjkt upstream](https://github.com/Meow-prjkt/android_hardware_dolby)
 
 I keep upstream authorship and licenses with their projects. The ginkgo and SM6125 trees link to their upstream bases and build sources in their READMEs.
 
