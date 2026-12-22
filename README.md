@@ -17,7 +17,7 @@
 I'm **lianggii**. I'm learning Android ROM development by building and testing on my own devices.
 
 - **BlissROMs 20.2 (Xylobium) · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds with RUAS kernel, Leica Camera 5.0, and Lunaris Dolby.
-- **LightningOS 1.1 (Ignition) · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds.
+- **LightningOS 1.1 (Ignition) · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - official maintainer (next build pending updated source).
 - **MistOS 5.2 · Android 17 · Redmi Note 8/8T (`ginkgo`/`willow`)** - unofficial builds and device-tree work.
 - **Redmi Note 9 Pro (`joyeuse`, part of the `miatoll` family)** - a second device I use and test on.
 - Recent work: building PenguinOS 17.1 for `ginkgo`.
@@ -36,7 +36,7 @@ I'm **lianggii**. I'm learning Android ROM development by building and testing o
 | [android_device_xiaomi_sm6125-common](https://github.com/lianggii/android_device_xiaomi_sm6125-common/tree/lineage-24.0) | shared SM6125 configuration, Dolby audio, and Floppy kernel selection |
 | [Floppy kernel](https://github.com/FlopKernel-Series/flop_trinket-mi_kernel/tree/floppy-unity) | upstream kernel source used by the LightningOS builds |
 
-The ginkgo build is **unofficial**. I only describe a feature as working after I have checked it on-device.
+The ginkgo builds are **unofficial** except for official LightningOS releases. I only describe a feature as working after I have checked it on-device.
 
 ## ROM downloads
 
